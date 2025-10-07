@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Selección de fechas en JQuery UI Datepicker" tests="2" skipped="0" failures="0" errors="0" timestamp="2025-10-07T21:31:10" hostname="DESKTOP-LEJKCVU" time="30.19">
+  <properties/>
+  <testcase name="Reserva de una cita seleccionando una fecha en el calendario" classname="Selección de fechas en JQuery UI Datepicker" time="19.889"/>
+  <testcase name="Selección de una fecha específica en un mes diferente" classname="Selección de fechas en JQuery UI Datepicker" time="10.301"/>
+  <system-out><![CDATA[
+@Scenario1
+Scenario: Reserva de una cita seleccionando una fecha en el calendario ?[90m# src/test/resources/features/datepicker.feature:7?[0m
+  ?[32mGiven ?[0m?[32mque el usuario abre la pÃ¡gina de Datepicker?[0m                    ?[90m# co.sqasa.stepdefinitions.DatepickerStepDefinitions.queElUsuarioAbreLaPaginaDeDatepicker()?[0m
+  ?[32mWhen ?[0m?[32mselecciona el dÃ­a ?[0m?[32m?[1m15?[0m?[32m del mes actual?[0m                             ?[90m# co.sqasa.stepdefinitions.DatepickerStepDefinitions.seleccionaElDiaDelMesActual(java.lang.Integer)?[0m
+  ?[32mThen ?[0m?[32mla fecha seleccionada debe contener el dÃ­a ?[0m?[32m?[1m"15"?[0m                 ?[90m# co.sqasa.stepdefinitions.DatepickerStepDefinitions.laFechaSeleccionadaDebeContenerElDia(java.lang.String)?[0m
+
+@Scenario2
+Scenario: SelecciÃ³n de una fecha especÃ­fica en un mes diferente ?[90m# src/test/resources/features/datepicker.feature:12?[0m
+  ?[32mGiven ?[0m?[32mque el usuario abre la pÃ¡gina de Datepicker?[0m             ?[90m# co.sqasa.stepdefinitions.DatepickerStepDefinitions.queElUsuarioAbreLaPaginaDeDatepicker()?[0m
+  ?[32mWhen ?[0m?[32mselecciona el dÃ­a ?[0m?[32m?[1m10?[0m?[32m del prÃ³ximo mes?[0m                     ?[90m# co.sqasa.stepdefinitions.DatepickerStepDefinitions.seleccionaElDiaDelProximoMes(java.lang.Integer)?[0m
+  ?[32mThen ?[0m?[32mla fecha seleccionada debe contener el dÃ­a ?[0m?[32m?[1m"10"?[0m          ?[90m# co.sqasa.stepdefinitions.DatepickerStepDefinitions.laFechaSeleccionadaDebeContenerElDia(java.lang.String)?[0m
+]]></system-out>
+  <system-err><![CDATA[oct. 07, 2025 4:31:16 P. M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 141
+oct. 07, 2025 4:31:16 P. M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 141.0.7390.55. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.23.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+oct. 07, 2025 4:31:32 P. M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 141
+oct. 07, 2025 4:31:32 P. M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 141.0.7390.55. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.23.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+</testsuite>

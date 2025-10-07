@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta http-equiv="x-ua-compatible" content="IE=edge"/>
+<title>Test results - Class Selección de fechas en JQuery UI Datepicker</title>
+<link href="../css/base-style.css" rel="stylesheet" type="text/css"/>
+<link href="../css/style.css" rel="stylesheet" type="text/css"/>
+<script src="../js/report.js" type="text/javascript"></script>
+</head>
+<body>
+<div id="content">
+<h1>Class Selección de fechas en JQuery UI Datepicker</h1>
+<div class="breadcrumbs">
+<a href="../index.html">all</a> &gt; 
+<a href="../packages/default-package.html">default-package</a> &gt; Selección de fechas en JQuery UI Datepicker</div>
+<div id="summary">
+<table>
+<tr>
+<td>
+<div class="summaryGroup">
+<table>
+<tr>
+<td>
+<div class="infoBox" id="tests">
+<div class="counter">2</div>
+<p>tests</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="failures">
+<div class="counter">0</div>
+<p>failures</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="ignored">
+<div class="counter">0</div>
+<p>ignored</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="duration">
+<div class="counter">30.190s</div>
+<p>duration</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</td>
+<td>
+<div class="infoBox success" id="successRate">
+<div class="percent">100%</div>
+<p>successful</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+<div id="tabs">
+<ul class="tabLinks">
+<li>
+<a href="#tab0">Tests</a>
+</li>
+<li>
+<a href="#tab1">Standard output</a>
+</li>
+<li>
+<a href="#tab2">Standard error</a>
+</li>
+</ul>
+<div id="tab0" class="tab">
+<h2>Tests</h2>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Duration</th>
+<th>Result</th>
+</tr>
+</thead>
+<tr>
+<td class="success">Reserva de una cita seleccionando una fecha en el calendario</td>
+<td class="success">19.889s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">Selección de una fecha específica en un mes diferente</td>
+<td class="success">10.301s</td>
+<td class="success">passed</td>
+</tr>
+</table>
+</div>
+<div id="tab1" class="tab">
+<h2>Standard output</h2>
+<span class="code">
+<pre>
+@Scenario1
+Scenario: Reserva de una cita seleccionando una fecha en el calendario ?[90m# src/test/resources/features/datepicker.feature:7?[0m
+  ?[32mGiven ?[0m?[32mque el usuario abre la pÃ¡gina de Datepicker?[0m                    ?[90m# co.sqasa.stepdefinitions.DatepickerStepDefinitions.queElUsuarioAbreLaPaginaDeDatepicker()?[0m
+  ?[32mWhen ?[0m?[32mselecciona el dÃ­a ?[0m?[32m?[1m15?[0m?[32m del mes actual?[0m                             ?[90m# co.sqasa.stepdefinitions.DatepickerStepDefinitions.seleccionaElDiaDelMesActual(java.lang.Integer)?[0m
+  ?[32mThen ?[0m?[32mla fecha seleccionada debe contener el dÃ­a ?[0m?[32m?[1m&quot;15&quot;?[0m                 ?[90m# co.sqasa.stepdefinitions.DatepickerStepDefinitions.laFechaSeleccionadaDebeContenerElDia(java.lang.String)?[0m
+
+@Scenario2
+Scenario: SelecciÃ³n de una fecha especÃ­fica en un mes diferente ?[90m# src/test/resources/features/datepicker.feature:12?[0m
+  ?[32mGiven ?[0m?[32mque el usuario abre la pÃ¡gina de Datepicker?[0m             ?[90m# co.sqasa.stepdefinitions.DatepickerStepDefinitions.queElUsuarioAbreLaPaginaDeDatepicker()?[0m
+  ?[32mWhen ?[0m?[32mselecciona el dÃ­a ?[0m?[32m?[1m10?[0m?[32m del prÃ³ximo mes?[0m                     ?[90m# co.sqasa.stepdefinitions.DatepickerStepDefinitions.seleccionaElDiaDelProximoMes(java.lang.Integer)?[0m
+  ?[32mThen ?[0m?[32mla fecha seleccionada debe contener el dÃ­a ?[0m?[32m?[1m&quot;10&quot;?[0m          ?[90m# co.sqasa.stepdefinitions.DatepickerStepDefinitions.laFechaSeleccionadaDebeContenerElDia(java.lang.String)?[0m
+</pre>
+</span>
+</div>
+<div id="tab2" class="tab">
+<h2>Standard error</h2>
+<span class="code">
+<pre>oct. 07, 2025 4:31:16 P. M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 141
+oct. 07, 2025 4:31:16 P. M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 141.0.7390.55. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.23.0` where the version (&quot;v86&quot;) matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+oct. 07, 2025 4:31:32 P. M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 141
+oct. 07, 2025 4:31:32 P. M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 141.0.7390.55. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.23.0` where the version (&quot;v86&quot;) matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+</pre>
+</span>
+</div>
+</div>
+<div id="footer">
+<p>
+<div>
+<label class="hidden" id="label-for-line-wrapping-toggle" for="line-wrapping-toggle">Wrap lines
+<input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
+</label>
+</div>Generated by 
+<a href="http://www.gradle.org">Gradle 7.4.2</a> at 7/10/2025, 4:31:42 p. m.</p>
+</div>
+</div>
+</body>
+</html>

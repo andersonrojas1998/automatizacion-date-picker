@@ -1,0 +1,114 @@
+/*apply plugin: 'java-library'
+apply plugin: 'net.serenity-bdd.aggregator'
+
+
+repositories {
+    mavenLocal()
+    mavenCentral()
+    jcenter()
+}
+
+buildscript {
+    repositories {
+        mavenLocal()
+        mavenCentral()
+        jcenter()
+    }
+    dependencies {
+
+        classpath("net.serenity-bdd:serenity-gradle-plugin:2.0.80")
+    }
+}
+
+
+dependencies {
+
+   implementation 'net.serenity-bdd:serenity-junit:2.0.80'
+    implementation 'net.serenity-bdd:serenity-cucumber:1.9.45'
+    implementation 'net.serenity-bdd:serenity-core:2.0.80'
+    implementation 'org.slf4j:slf4j-simple:1.7.7'
+    implementation 'com.google.guava:guava:23.0'
+    implementation group: 'org.apache.poi', name: 'poi', version: '3.17'
+    implementation group: 'org.apache.poi', name: 'poi-ooxml', version: '3.17'
+ // inicio 
+
+
+ // Serenity BDD core
+    implementation 'net.serenity-bdd:serenity-core:4.1.17'
+    implementation 'net.serenity-bdd:serenity-junit:4.1.17'
+    implementation 'net.serenity-bdd:serenity-screenplay:4.1.17'
+    implementation 'net.serenity-bdd:serenity-screenplay-webdriver:4.1.17'
+
+    // Cucumber + Serenity
+    testImplementation 'net.serenity-bdd:serenity-cucumber:4.1.17'
+    testImplementation 'io.cucumber:cucumber-java:7.14.0'
+    testImplementation 'io.cucumber:cucumber-junit:7.14.0'
+    testImplementation 'io.cucumber:cucumber-core:7.14.0'
+    testImplementation 'io.cucumber:cucumber-plugin:7.14.0'
+    testImplementation 'io.cucumber:cucumber-jvm-deps:1.0.6'
+
+    // WebDriver y otras utilidades
+    testImplementation 'org.seleniumhq.selenium:selenium-java:4.23.0'
+    testImplementation 'junit:junit:4.13.2'
+
+
+ 
+
+
+}
+
+
+test {
+
+    ignoreFailures = true
+}
+
+
+tasks.withType(JavaCompile) {
+    options.encoding = 'UTF-8'
+}
+
+
+gradle.startParameter.continueOnFailure = true
+
+*/
+plugins {
+    id 'java-library'
+}
+
+repositories {
+    mavenCentral()
+    jcenter()
+}
+
+dependencies {
+    // Serenity core + Screenplay
+    implementation 'net.serenity-bdd:serenity-core:4.1.17'
+    implementation 'net.serenity-bdd:serenity-junit:4.1.17'
+    implementation 'net.serenity-bdd:serenity-screenplay:4.1.17'
+    implementation 'net.serenity-bdd:serenity-screenplay-webdriver:4.1.17'
+
+    // Cucumber + Serenity
+    testImplementation 'net.serenity-bdd:serenity-cucumber:4.1.17'
+    testImplementation 'io.cucumber:cucumber-java:7.14.0'
+    testImplementation 'io.cucumber:cucumber-junit:7.14.0'
+
+    // WebDriver
+    testImplementation 'org.seleniumhq.selenium:selenium-java:4.23.0'
+    testImplementation 'junit:junit:4.13.2'
+}
+
+test {
+    useJUnit()
+    testLogging {
+        events "passed", "failed", "skipped", "standardOut", "standardError"
+        showStandardStreams = true
+    }
+    ignoreFailures = false
+}
+
+tasks.withType(JavaCompile) {
+    options.encoding = 'UTF-8'
+}
+
+gradle.startParameter.continueOnFailure = true
